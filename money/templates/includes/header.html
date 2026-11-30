@@ -28,13 +28,6 @@
                         </li>
                         <li><a class="dropdown-item" href="{% url 'money:bills' %}">{% trans 'Bills' %}</a></li>
                         <li><a class="dropdown-item" href="{% url 'money:tags_all' %}">{% trans 'Tags' %}</a></li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-                        {% for a in ACCOUNTING_PERIODS %}
-                        <li><a class="dropdown-item" href="{% url 'money:consulting' a.id %}">{% trans 'Consulting' %}
-                            {{ a.title }}</a></li>
-                        {% endfor %}
                     </ul>
                 </li>
                 <li class="nav-item dropdown">
