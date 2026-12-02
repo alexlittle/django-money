@@ -15,6 +15,7 @@
 				<th class="number">{% trans 'Credit' %}</th>
 				<th class="number">{% trans 'Debit' %}</th>
 				<th class="number">{% trans 'Type' %}</th>
+				<th>{% trans 'On statement' %}</th>
 				<th>{% trans 'Actions' %}</th>
 			</tr>
 		</thead>
@@ -27,6 +28,7 @@
 	<td class="number">{{ t.credit|floatformat:"2g" }}</td>
 	<td class="number">{{ t.debit|floatformat:"2g" }}</td>
 	<td class="number">{{ t.payment_type }}</td>
+	<td>{{ t.on_statement|yesno:"True,False" }}</td>
 	<td><a href="{% url 'admin:money_transaction_change' t.id %}" target="_blank">{% trans 'Edit' %}</a></td>
 {% endfor %}	
 </tbody>
